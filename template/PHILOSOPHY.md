@@ -1,6 +1,6 @@
 # Team Context Philosophy
 
-Guidelines for contributing to and maintaining this repo. For the full pitch and background, see the [project README](https://github.com/michaelimas1/team-context-template).
+Guidelines for contributing to and maintaining this repo. For the full pitch and background, see the [project README](https://github.com/stardust-builders/team-context-template).
 
 ## Principles
 

@@ -77,7 +77,7 @@ Teams typically build 5-15 custom skills on top of these within the first month.
 
 ```bash
 cd your-repo
-npx degit michaelimas1/team-context-template/template .
+npx degit stardust-builders/team-context-template/template .
 git add -A && git commit -m "init: team context from template"
 claude
 ```

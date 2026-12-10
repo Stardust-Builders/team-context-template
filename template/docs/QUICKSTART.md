@@ -20,7 +20,7 @@ Or use an existing empty one. We recommend naming it `{team-slug}-context` (e.g.
 
 ```bash
 cd your-repo
-npx degit michaelimas1/team-context-template/template . && git add -A && git commit -m "init: team context from template"
+npx degit stardust-builders/team-context-template/template . && git add -A && git commit -m "init: team context from template"
 ```
 
 This copies all the template files into your repo without git history.
